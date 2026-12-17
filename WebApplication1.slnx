@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ImageProcessorFunction/ImageProcessorFunction.csproj" Id="8dd43d08-b9de-42d9-bdf1-bd118dc2c756" />
+  <Project Path="WebApplication1/WebApplication1.csproj" />
+</Solution>

@@ -1,0 +1,21 @@
+@WebApplication1_HostAddress = https://localhost:7255
+
+GET {{WebApplication1_HostAddress}}/weatherforecast/
+
+Accept: application/json
+###
+POST {{WebApplication1_HostAddress}}/api/CloudStorage/upload-log
+Content-Type: application/json
+
+"Ilk bulut dosyam!"
+
+###
+POST {{WebApplication1_HostAddress}}/api/CloudStorage/upload-image
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="test.png"
+Content-Type: image/png
+
+<C:\Users\deniz\Desktop\test.png
+--WebAppBoundary--
